@@ -1,8 +1,0 @@
-/* Boucherie de Saint-Cannat : liseré rouge-viande sous les titres, carrelage blanc discret, photos carrées. */
-.hero .hero-name, .section h2 { letter-spacing: .02em; text-transform: uppercase; }
-.section h2::after { content: ""; display: block; width: 56px; height: 4px; margin-top: 12px; background: #B3342B; }
-.section-paper { background-image: linear-gradient(rgba(0,0,0,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(0,0,0,.045) 1px, transparent 1px); background-size: 56px 56px; }
-.footer .brand-name, .topbar .brand-name { text-transform: uppercase; letter-spacing: .03em; }
-.hero .hero-tagline, .hero .tagline, .hero p { font-family: var(--font-text, "Barlow", sans-serif); font-style: normal; font-weight: 500; }
-.topbar { background: rgba(15,23,19,.88); backdrop-filter: blur(6px); }
-@media (max-width: 959px) { .hero { background-image: linear-gradient(180deg, rgba(15,23,19,.35), rgba(15,23,19,.8) 55%); background-blend-mode: normal; } .hero .hero-name, .hero p { text-shadow: 0 2px 14px rgba(0,0,0,.8); } }
